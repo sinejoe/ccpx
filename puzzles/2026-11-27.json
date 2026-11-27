@@ -1,0 +1,326 @@
+{
+  "id": "20261127",
+  "date": "2026-11-27",
+  "kickerDate": "Nov 27 2026",
+  "title": "“Don’t Overdo It”",
+  "subtitle": "Jonesin' by Matt Jones — so what’s left?",
+  "solutionSalt": "ccpxwd-2026-ref-solve",
+  "solutionHashesFile": "puzzles/2026-11-27.solution-hashes.txt",
+  "pattern": [
+    ".....#....#....",
+    ".....#....#....",
+    "..........#....",
+    "###......#.....",
+    "....#...#......",
+    "....#.......###",
+    "....###........",
+    "....#.....#....",
+    "........###....",
+    "###.......#....",
+    "......#...#....",
+    ".....#......###",
+    "....#..........",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "across": [
+    [
+      1,
+      "UnitedHealthcare rival"
+    ],
+    [
+      6,
+      "Shoe designer Jimmy"
+    ],
+    [
+      10,
+      "Grab"
+    ],
+    [
+      14,
+      "Go bad"
+    ],
+    [
+      15,
+      "Listen to an audiobook (it counts)"
+    ],
+    [
+      16,
+      "Lawnmower brand that means “bull”"
+    ],
+    [
+      17,
+      "Charles III’s protectors"
+    ],
+    [
+      19,
+      "1871 Verdi opera"
+    ],
+    [
+      20,
+      "Some Westminster participants"
+    ],
+    [
+      21,
+      "Disinfectant spray brand"
+    ],
+    [
+      22,
+      "Religious offshoot"
+    ],
+    [
+      25,
+      "Athletic org. for Wake Forest and Syracuse"
+    ],
+    [
+      26,
+      "Fix-it types, briefly"
+    ],
+    [
+      27,
+      "It surrounds a pupil"
+    ],
+    [
+      28,
+      "Breakfast meat at a taqueria"
+    ],
+    [
+      30,
+      "Go down to the water?"
+    ],
+    [
+      31,
+      "Kevin portrayer in “Home Alone”"
+    ],
+    [
+      35,
+      "Like integer multiples of 2"
+    ],
+    [
+      36,
+      "“The Legend of Zelda” currency"
+    ],
+    [
+      38,
+      "“Schitt’s Creek” surname"
+    ],
+    [
+      39,
+      "Nation north of South Africa"
+    ],
+    [
+      41,
+      "Good sense"
+    ],
+    [
+      42,
+      "Frequent fliers"
+    ],
+    [
+      45,
+      "Where Cleveland and Buffalo are situated"
+    ],
+    [
+      46,
+      "It’s surrounded by crust"
+    ],
+    [
+      49,
+      "Prefix with centennial (come 2076)"
+    ],
+    [
+      50,
+      "Bausch & Lomb product"
+    ],
+    [
+      51,
+      "Stay away from"
+    ],
+    [
+      52,
+      "China feature (the dishware, not the country)"
+    ],
+    [
+      54,
+      "Around 2.2 lbs."
+    ],
+    [
+      55,
+      "Overdoes it"
+    ],
+    [
+      59,
+      "Panache"
+    ],
+    [
+      60,
+      "Prep a piano for performance"
+    ],
+    [
+      61,
+      "Nebraska city with a zoo"
+    ],
+    [
+      62,
+      "Without, in typography"
+    ],
+    [
+      63,
+      "Focus of some centers"
+    ],
+    [
+      64,
+      "Thompson who plays host Reese De’What on “SNL”"
+    ]
+  ],
+  "down": [
+    [
+      1,
+      "“Do I have to ___?”"
+    ],
+    [
+      2,
+      "“Pen” lead-in"
+    ],
+    [
+      3,
+      "Long weight?"
+    ],
+    [
+      4,
+      "Hearing snoring and faucet drips, e.g.?"
+    ],
+    [
+      5,
+      "As well"
+    ],
+    [
+      6,
+      "Sound of eating corn nuts"
+    ],
+    [
+      7,
+      "Skull, vis-à-vis the brain?"
+    ],
+    [
+      8,
+      "Regatta needs"
+    ],
+    [
+      9,
+      "Unusual"
+    ],
+    [
+      10,
+      "Utilize the hotel benefits?"
+    ],
+    [
+      11,
+      "Radio static, e.g."
+    ],
+    [
+      12,
+      "Passion"
+    ],
+    [
+      13,
+      "Hockey stat"
+    ],
+    [
+      18,
+      "Chipotle add-on, informally"
+    ],
+    [
+      21,
+      "Minnelli in “Arrested Development”"
+    ],
+    [
+      22,
+      "Result of a record adjustment?"
+    ],
+    [
+      23,
+      "Cynthia who didn’t play Elphaba in the “Nigerian Wicked” sketch on “SNL U.K.”"
+    ],
+    [
+      24,
+      "Catlike mammal"
+    ],
+    [
+      26,
+      "D&D needs"
+    ],
+    [
+      29,
+      "Singer (and 2007 “Canadian Idol” contestant) Carly ___ Jepsen"
+    ],
+    [
+      32,
+      "Longest river of France"
+    ],
+    [
+      33,
+      "“The Lord of the Rings” actor Sean"
+    ],
+    [
+      34,
+      "Approvals"
+    ],
+    [
+      36,
+      "Steakhouse option"
+    ],
+    [
+      37,
+      "Old soul, in new slang"
+    ],
+    [
+      40,
+      "Representing any card value"
+    ],
+    [
+      43,
+      "Clears the board"
+    ],
+    [
+      44,
+      "Droop in the heat"
+    ],
+    [
+      46,
+      "Adds up to"
+    ],
+    [
+      47,
+      "St. Teresa’s Spanish birthplace"
+    ],
+    [
+      48,
+      "“Inception” director Christopher"
+    ],
+    [
+      52,
+      "Acrid"
+    ],
+    [
+      53,
+      "Get a glimpse"
+    ],
+    [
+      55,
+      "Game with a recently released “VI” sequel"
+    ],
+    [
+      56,
+      "Enthusiast"
+    ],
+    [
+      57,
+      "“I see it now!”"
+    ],
+    [
+      58,
+      "Tried to get elected"
+    ]
+  ]
+}
