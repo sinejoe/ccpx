@@ -1,0 +1,326 @@
+{
+  "id": "20261211",
+  "date": "2026-12-11",
+  "kickerDate": "Dec 11 2026",
+  "title": "“Candy for Grown-Ups”",
+  "subtitle": "Jonesin' by Matt Jones — change a letter, make it more adult.",
+  "solutionSalt": "ccpxwd-2026-ref-solve",
+  "solutionHashesFile": "puzzles/2026-12-11.solution-hashes.txt",
+  "pattern": [
+    ".....#....#....",
+    ".....#....#....",
+    ".....#.........",
+    "#.............#",
+    "###...###...###",
+    "...........#...",
+    "....#.....#....",
+    "....##...##....",
+    "....#.....#....",
+    "...#...........",
+    "###...###...###",
+    "#.............#",
+    ".........#.....",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "across": [
+    [
+      1,
+      "“Unsafe at Any Speed” author Ralph"
+    ],
+    [
+      6,
+      "Nerf product, before all the darts"
+    ],
+    [
+      10,
+      "BBQ skewer"
+    ],
+    [
+      14,
+      "Prefix for “glass”"
+    ],
+    [
+      15,
+      "Broadway “Death of a Salesman” director Kazan"
+    ],
+    [
+      16,
+      "Hawaiian coffee region"
+    ],
+    [
+      17,
+      "“Mea ___”"
+    ],
+    [
+      18,
+      "Family expansions, sometimes"
+    ],
+    [
+      20,
+      "Candy for those who remember 1980s Ringwald movies?"
+    ],
+    [
+      22,
+      "One step ___ time"
+    ],
+    [
+      23,
+      "Premiere on terrestrial TV"
+    ],
+    [
+      24,
+      "Candy full of pours at the brewhouse?"
+    ],
+    [
+      30,
+      "Wanna-___"
+    ],
+    [
+      33,
+      "Before long"
+    ],
+    [
+      34,
+      "Jayne Torvill and Meera Syal, as of 2026"
+    ],
+    [
+      35,
+      "With “The,” nickname for the Chicago sculpture that hundreds tried (but failed) to push 7 inches in November"
+    ],
+    [
+      36,
+      "Go for the gold"
+    ],
+    [
+      37,
+      "Ghost line"
+    ],
+    [
+      38,
+      "Biblical preposition"
+    ],
+    [
+      39,
+      "Upcoming role for Pattinson"
+    ],
+    [
+      40,
+      "Thudding sound"
+    ],
+    [
+      42,
+      "Ticket leftover"
+    ],
+    [
+      43,
+      "“Knives Out” actress de Armas"
+    ],
+    [
+      44,
+      "Candy whose main ingredient is also in beer?"
+    ],
+    [
+      46,
+      "Cured meat"
+    ],
+    [
+      47,
+      "Touch on the shoulder"
+    ],
+    [
+      48,
+      "Candy sporting just a little facial hair?"
+    ],
+    [
+      55,
+      "Fruit-based alcoholic drink"
+    ],
+    [
+      56,
+      "“Amo,” translated"
+    ],
+    [
+      58,
+      "Nueve preceder"
+    ],
+    [
+      59,
+      "Croft of “Tomb Raider”"
+    ],
+    [
+      60,
+      "Junction points"
+    ],
+    [
+      61,
+      "Leave in shock"
+    ],
+    [
+      62,
+      "“Widow’s Bay” award"
+    ],
+    [
+      63,
+      "Curling projectile"
+    ]
+  ],
+  "down": [
+    [
+      1,
+      "Background figure in a video game"
+    ],
+    [
+      2,
+      "Diploma holder"
+    ],
+    [
+      3,
+      "Jane’s Addiction album “Ritual ___ Habitual”"
+    ],
+    [
+      4,
+      "It follows “Today” in a Vox podcast title"
+    ],
+    [
+      5,
+      "Bridge over Venice’s Grand Canal"
+    ],
+    [
+      6,
+      "Chicago player"
+    ],
+    [
+      7,
+      "“Betsy’s Wedding” director Alan"
+    ],
+    [
+      8,
+      "Serengeti prowler"
+    ],
+    [
+      9,
+      "They’re cute but often won’t let you get up"
+    ],
+    [
+      10,
+      "Downhill expert"
+    ],
+    [
+      11,
+      "Meager"
+    ],
+    [
+      12,
+      "Places to stop for the night"
+    ],
+    [
+      13,
+      "Helpers for profs"
+    ],
+    [
+      19,
+      "Anything but that!"
+    ],
+    [
+      21,
+      "36 inches"
+    ],
+    [
+      24,
+      "___ Juice (smoothie chain)"
+    ],
+    [
+      25,
+      "Workers’ group"
+    ],
+    [
+      26,
+      "Italian grandma"
+    ],
+    [
+      27,
+      "“Narcos” figure Escobar"
+    ],
+    [
+      28,
+      "“Fold”"
+    ],
+    [
+      29,
+      "Bold highlighter hues"
+    ],
+    [
+      30,
+      "Japanese box lunch"
+    ],
+    [
+      31,
+      "Devour completely"
+    ],
+    [
+      32,
+      "Elitist types"
+    ],
+    [
+      35,
+      "Flier into the Outback"
+    ],
+    [
+      40,
+      "Gather from various sources"
+    ],
+    [
+      41,
+      "___ and kin (friends and relatives)"
+    ],
+    [
+      44,
+      "After-bath powder"
+    ],
+    [
+      45,
+      "American realist Thomas who painted “The Chess Players” (1876)"
+    ],
+    [
+      46,
+      "HOMES starter"
+    ],
+    [
+      48,
+      "Party faction"
+    ],
+    [
+      49,
+      "Island where Jason Momoa was born"
+    ],
+    [
+      50,
+      "Batman portrayer West"
+    ],
+    [
+      51,
+      "Period in office"
+    ],
+    [
+      52,
+      "Blues guitarist Robert"
+    ],
+    [
+      53,
+      "Animal on Mauritius’s coat of arms"
+    ],
+    [
+      54,
+      "“Frozen” reindeer"
+    ],
+    [
+      55,
+      "Opp. of neg."
+    ],
+    [
+      57,
+      "Linguistic suffix"
+    ]
+  ]
+}
