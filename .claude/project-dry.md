@@ -274,7 +274,9 @@ discouraged and the user's main Chrome is off limits. Useful selectors:
   `cache:'no-store'`; a push to `main` is live in ~1 min.
 - **`build.js`'s dev-export strip check is by name.** Any mention of `devExportBox` /
   `devExportText` / `isPreviewHost` outside the marker regions (even a CSS selector in an
-  unrelated handler) fails the production build. Run `node build.js` before pushing.
+  unrelated handler) fails the production build. Run `node build.js` before pushing anything that
+  touches served files (`index.html`, `archive.html`, `404.html`, `build.js`, `generate_og_image.js`,
+  `puzzles/`, `_redirects`, favicons). Doc-only pushes (`.claude/`, `skill/`, README) can skip it.
 - **Solved-grid lock** (`isSolveLocked` in `index.html`): testing it needs a known solve, and
   only hashes are stored — in Playwright, fill the grid with any letters, rebuild
   `SOLUTION_HASHES` from `sha256hex(SOLUTION_SALT + wordText(...))`, and stub `window.confirm`
@@ -366,4 +368,4 @@ discouraged and the user's main Chrome is off limits. Useful selectors:
   endpoint is better anyway).
 
 ---
-**Last updated:** 2026-12-13 — plaintext solutions written for 11/13–12/11.
+**Last updated:** 2026-12-13 — plaintext solutions written for 11/13–12/11; `build.js` pre-push rule narrowed to served files.
