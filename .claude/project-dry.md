@@ -313,7 +313,7 @@ discouraged and the user's main Chrome is off limits. Useful selectors:
 - **Plaintext solutions** live locally in `working-files/<date>/solution.txt` (gitignored, never
   committed or shipped). The user wants one per puzzle, so write or refresh it whenever hashes are written.
   The old `puzzles/*.solution.json` scratch files are gone. All 9 were rebuilt and hash-verified on 2026-10-04;
-  10/09–11/06 were written and hash-verified on 2026-11-06. The header line says "official printed key" once
+  10/09–11/06 were written and hash-verified on 2026-11-06; 11/13–12/11 on 2026-12-13 (11/06–12/04 relabeled official). The header line says "official printed key" once
   `solutionSource` is `official`, otherwise "reference solve". Parse grids by skipping only that first line,
   since rows can start with `#`.
 - `.jekyll-cache/` is stale; nothing here uses Jekyll.
@@ -366,4 +366,4 @@ discouraged and the user's main Chrome is off limits. Useful selectors:
   endpoint is better anyway).
 
 ---
-**Last updated:** 2026-11-06 — added the weekly cloud-routine section (routines, bridge, stages, permissions, scripts) and routine gotchas; 3 entries superseded.
+**Last updated:** 2026-12-13 — plaintext solutions written for 11/13–12/11.
