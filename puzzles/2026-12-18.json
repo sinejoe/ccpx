@@ -1,0 +1,326 @@
+{
+  "id": "20261218",
+  "date": "2026-12-18",
+  "kickerDate": "Dec 18 2026",
+  "title": "“Snake Pit”",
+  "subtitle": "Jonesin' by Matt Jones — why did it have to be snakes?",
+  "solutionSalt": "ccpxwd-2026-ref-solve",
+  "solutionHashesFile": "puzzles/2026-12-18.solution-hashes.txt",
+  "pattern": [
+    ".....#....#....",
+    ".....#....#....",
+    "..........#....",
+    "....#......#...",
+    "###......#...##",
+    "...#.....#....#",
+    "........#.....#",
+    ".......#.......",
+    "#.....#........",
+    "#....#.....#...",
+    "##...#......###",
+    "...#......#....",
+    "....#..........",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "across": [
+    [
+      1,
+      "Acronym that demonstrates solidarity between communities based on shared discrimination"
+    ],
+    [
+      6,
+      "Singer-songwriter Bareilles"
+    ],
+    [
+      10,
+      "Milk option"
+    ],
+    [
+      14,
+      "“All Quiet on the Western Front” author ___ Maria Remarque"
+    ],
+    [
+      15,
+      "French islands"
+    ],
+    [
+      16,
+      "Tilted tower town"
+    ],
+    [
+      17,
+      "“I’m outta here”"
+    ],
+    [
+      19,
+      "Cooling-off period"
+    ],
+    [
+      20,
+      "Contribution to a pot"
+    ],
+    [
+      21,
+      "What exterior doors typically do"
+    ],
+    [
+      23,
+      "Succeeded at musical chairs"
+    ],
+    [
+      24,
+      "Take illegally"
+    ],
+    [
+      26,
+      "Naughty by Nature hit reimagined in nerdcore rapper MC Hawking’s “Entropy”"
+    ],
+    [
+      28,
+      "Grossed-out sounds"
+    ],
+    [
+      31,
+      "Birch family hardwood"
+    ],
+    [
+      32,
+      "Unretracted tongue partially hanging out, in cute-pet-speak"
+    ],
+    [
+      34,
+      "Satirical outlet that took over InfoWars in 2026"
+    ],
+    [
+      36,
+      "French term describing smooth, shiny sugar coating on fruit"
+    ],
+    [
+      37,
+      "Listen"
+    ],
+    [
+      38,
+      "Show the bouncer your hand stamp, e.g."
+    ],
+    [
+      40,
+      "Answered in the form of a question?"
+    ],
+    [
+      41,
+      "It hits the divider, in volleyball"
+    ],
+    [
+      42,
+      "Show hosted by Drew Carey, in fan shorthand"
+    ],
+    [
+      43,
+      "Balance sheet items"
+    ],
+    [
+      44,
+      "Agcy. created after the Manhattan Project"
+    ],
+    [
+      45,
+      "Scrabble vowel value"
+    ],
+    [
+      46,
+      "Title detective played by Idris Elba"
+    ],
+    [
+      48,
+      "Large coffee vessel"
+    ],
+    [
+      50,
+      "Composer Shostakovich"
+    ],
+    [
+      52,
+      "“Think nothing ___”"
+    ],
+    [
+      56,
+      "Welsh actress Joanna of “Love, Actually” and “Gavin & Stacey”"
+    ],
+    [
+      58,
+      "Pantone’s 2027 Color of the Year (“a watery blue-green hue”)"
+    ],
+    [
+      60,
+      "Pizzeria fixture"
+    ],
+    [
+      61,
+      "___ Noelle (daughter of Katie Holmes and Tom Cruise)"
+    ],
+    [
+      62,
+      "Attend a get-together"
+    ],
+    [
+      63,
+      "Bird’s-___ soup"
+    ],
+    [
+      64,
+      "Al Gore’s home st."
+    ],
+    [
+      65,
+      "___ Valdez (supertanker in the 1989 oil spill)"
+    ]
+  ],
+  "down": [
+    [
+      1,
+      "“Mambo No. 5” singer Lou"
+    ],
+    [
+      2,
+      "Fe is its symbol"
+    ],
+    [
+      3,
+      "With “The,” Noah Wyle drama"
+    ],
+    [
+      4,
+      "Quarterfinals group, usually"
+    ],
+    [
+      5,
+      "When repeated, a ballroom dance"
+    ],
+    [
+      6,
+      "Slowly enjoyed, as a drink"
+    ],
+    [
+      7,
+      "Tied"
+    ],
+    [
+      8,
+      "“Spinal Tap” director Rob"
+    ],
+    [
+      9,
+      "Italian wine-growing province"
+    ],
+    [
+      10,
+      "Sunscreen bottle abbr."
+    ],
+    [
+      11,
+      "Korean compact that ended production in 2009"
+    ],
+    [
+      12,
+      "Actress Fisher of “Wedding Crashers”"
+    ],
+    [
+      13,
+      "Ice cream parlor order"
+    ],
+    [
+      18,
+      "“About that last thing... it wasn’t true”"
+    ],
+    [
+      22,
+      "The aristocracy (usually seen before “oblige”)"
+    ],
+    [
+      25,
+      "Jonesed (for)"
+    ],
+    [
+      27,
+      "Word after jet or astral"
+    ],
+    [
+      28,
+      "Shakespearean suffix"
+    ],
+    [
+      29,
+      "Triscuits grain"
+    ],
+    [
+      30,
+      "They’re technically animals, but lack organs"
+    ],
+    [
+      33,
+      "“Pet” annoyance"
+    ],
+    [
+      35,
+      "Pest control name in a red diamond"
+    ],
+    [
+      36,
+      "“So here’s some wild news ...”"
+    ],
+    [
+      38,
+      "Hold back"
+    ],
+    [
+      39,
+      "Letters on a VCR remote"
+    ],
+    [
+      41,
+      "Highway warning about changing course"
+    ],
+    [
+      43,
+      "In-crowd"
+    ],
+    [
+      47,
+      "Watch with a crown logo"
+    ],
+    [
+      48,
+      "Supported by"
+    ],
+    [
+      49,
+      "Party with glow sticks"
+    ],
+    [
+      51,
+      "Junk post?"
+    ],
+    [
+      53,
+      "Not genuine"
+    ],
+    [
+      54,
+      "“Ignorance ___ excuse”"
+    ],
+    [
+      55,
+      "Not now"
+    ],
+    [
+      57,
+      "“The Lord of the Rings” creature"
+    ],
+    [
+      59,
+      "Before, before a word"
+    ]
+  ]
+}
