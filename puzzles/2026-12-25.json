@@ -1,0 +1,334 @@
+{
+  "id": "20261225",
+  "date": "2026-12-25",
+  "kickerDate": "Dec 25 2026",
+  "title": "“Two Become One”",
+  "subtitle": "Jonesin' by Matt Jones — don’t worry if you’re single.",
+  "solutionSalt": "ccpxwd-2026-ref-solve",
+  "solutionHashesFile": "puzzles/2026-12-25.solution-hashes.txt",
+  "pattern": [
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#.....",
+    "............###",
+    ".......##......",
+    "...#...........",
+    "###...#...#....",
+    ".....#...#.....",
+    "....#...#...###",
+    "...........#...",
+    "......##.......",
+    "###............",
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#...."
+  ],
+  "across": [
+    [
+      1,
+      "Be effusive with praise"
+    ],
+    [
+      5,
+      "Sound like a banger?"
+    ],
+    [
+      9,
+      "Seattle sound"
+    ],
+    [
+      14,
+      "Ancient potato farmer"
+    ],
+    [
+      15,
+      "Account"
+    ],
+    [
+      16,
+      "Blown away"
+    ],
+    [
+      17,
+      "Ran like ink"
+    ],
+    [
+      18,
+      "“The Wire” role"
+    ],
+    [
+      19,
+      "Designated"
+    ],
+    [
+      20,
+      "Saxes and clarinets playing on “Black Magic Woman”?"
+    ],
+    [
+      23,
+      "Filipino American History Month"
+    ],
+    [
+      24,
+      "Less arduous"
+    ],
+    [
+      28,
+      "“Excitebike” gaming platform"
+    ],
+    [
+      29,
+      "Russian version of a purple dinosaur?"
+    ],
+    [
+      32,
+      "Moving truck item"
+    ],
+    [
+      33,
+      "___-pitch softball"
+    ],
+    [
+      34,
+      "“Happy’s Place” star McEntire"
+    ],
+    [
+      35,
+      "Commandment verb"
+    ],
+    [
+      38,
+      "It may involve a monthly membership"
+    ],
+    [
+      39,
+      "___ One (vodka brand)"
+    ],
+    [
+      40,
+      "“’Sblood, but you will not hear me” is his first line"
+    ],
+    [
+      41,
+      "“Schnookums”"
+    ],
+    [
+      42,
+      "Low"
+    ],
+    [
+      43,
+      "Steal only $0.01?"
+    ],
+    [
+      46,
+      "Pkg. for eggs"
+    ],
+    [
+      49,
+      "Christian in Hollywood"
+    ],
+    [
+      50,
+      "Conductor Dudamel"
+    ],
+    [
+      52,
+      "Claim from a hotel putting a dent in its clientele?"
+    ],
+    [
+      55,
+      "Restaurant guide publisher"
+    ],
+    [
+      58,
+      "Exclamation point, in printing"
+    ],
+    [
+      59,
+      "De-skin"
+    ],
+    [
+      60,
+      "Love to bits"
+    ],
+    [
+      61,
+      "One put on a pedestal"
+    ],
+    [
+      62,
+      "Bridge beam"
+    ],
+    [
+      63,
+      "Singer Frampton"
+    ],
+    [
+      64,
+      "Thanksgiving herb"
+    ],
+    [
+      65,
+      "Squares on a calendar"
+    ]
+  ],
+  "down": [
+    [
+      1,
+      "Guitar manufacturer"
+    ],
+    [
+      2,
+      "Loosen, as a shoe"
+    ],
+    [
+      3,
+      "Candle store variety"
+    ],
+    [
+      4,
+      "Couldn’t help but"
+    ],
+    [
+      5,
+      "Prehistoric cutting tool"
+    ],
+    [
+      6,
+      "“Blazing Saddles” character who repeatedly insists “That’s Hedley!”"
+    ],
+    [
+      7,
+      "“There ought to be ___!”"
+    ],
+    [
+      8,
+      "When doubled, a Nando’s sauce"
+    ],
+    [
+      9,
+      "Greek lyric poet known for his odes"
+    ],
+    [
+      10,
+      "Without any guarantee"
+    ],
+    [
+      11,
+      "Leg, to a film noir detective"
+    ],
+    [
+      12,
+      "Lamb watcher"
+    ],
+    [
+      13,
+      "“___: The Animated Series” (2026 Seth MacFarlane show)"
+    ],
+    [
+      21,
+      "Head monk"
+    ],
+    [
+      22,
+      "“So Sick” R&B artist"
+    ],
+    [
+      25,
+      "“Sure, sure”"
+    ],
+    [
+      26,
+      "Hamburg’s river"
+    ],
+    [
+      27,
+      "Not a hologram"
+    ],
+    [
+      30,
+      "“It’s Gonna Be Me” boy band"
+    ],
+    [
+      31,
+      "Stately tree"
+    ],
+    [
+      32,
+      "Pre-packaged programs that can slow down an operating system"
+    ],
+    [
+      35,
+      "Has a wee drink"
+    ],
+    [
+      36,
+      "Hard weather?"
+    ],
+    [
+      37,
+      "Taj Mahal’s setting"
+    ],
+    [
+      38,
+      "Portuguese colony in India"
+    ],
+    [
+      39,
+      "Chicken ___ (Japanese dish with panko crumbs)"
+    ],
+    [
+      41,
+      "Buffalo bunch"
+    ],
+    [
+      42,
+      "Get close"
+    ],
+    [
+      44,
+      "Show instability"
+    ],
+    [
+      45,
+      "Yuletide drink"
+    ],
+    [
+      46,
+      "Cantaloupe relative"
+    ],
+    [
+      47,
+      "It may hold a heated frozen dinner"
+    ],
+    [
+      48,
+      "Brown-___ (sycophants)"
+    ],
+    [
+      51,
+      "Barely warm"
+    ],
+    [
+      53,
+      "Hieroglyphics bird"
+    ],
+    [
+      54,
+      "Zip"
+    ],
+    [
+      55,
+      "Hit with a laser"
+    ],
+    [
+      56,
+      "Fruit drink"
+    ],
+    [
+      57,
+      "Caught onto"
+    ]
+  ]
+}
