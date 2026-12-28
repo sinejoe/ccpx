@@ -207,7 +207,7 @@ Query via the SQL API (needs the token's Account Analytics Read permission, adde
 curl -s -H "Authorization: Bearer $CF_API_TOKEN_SINE" \
   "https://api.cloudflare.com/client/v4/accounts/ee6dc5f16660ea40f92271ec5fc1ec2b/analytics_engine/sql" \
   -d "SELECT blob2 AS puzzle,
-        if(index1 IN ('d06402ec-f915-4445-b6fc-974fa2142600','0ca3a8d4-d18c-435a-b9ac-42f9497b7653'), 'joe',
+        if(index1 IN ('d06402ec-f915-4445-b6fc-974fa2142600','0ca3a8d4-d18c-435a-b9ac-42f9497b7653','1a747165-501e-4a61-a41e-a09d558db2b0'), 'joe',
           if(index1 = 'affa981c-c358-4c96-a287-313cc26664a2', 'cc', blob7)) AS me,
         blob1 AS event, count(DISTINCT index1) AS browsers,
         sum(_sample_interval) AS events
@@ -230,7 +230,8 @@ list each labeled person's devices. AE keeps data 3 months.
   their browser got `?me=` (2026-09-26, Charleston): d06402ec = joe's Mac Chrome and
   0ca3a8d4 = joe's iPhone Chrome (both later sent `joe` rows), affa981c = a cc Playwright
   run (1s after cc's 3770f6bc load). User (2026-09-27): count these as known, and don't
-  bring them up again when reporting. AE rows can't be edited, so the mapping lives in the
+  bring them up again when reporting. 1a747165 = joe's iPhone Chrome
+  on 2026-12-25 without its label (confirmed 2026-12-28). AE rows can't be edited, so the mapping lives in the
   query — keep it in every usage query.
 - Bot/headless user agents are dropped in `functions/api/e.js` since 2026-09-27; the
   query's `blob8 != 'Bot/headless'` hides the one crawler row stored before then
