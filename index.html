@@ -739,6 +739,10 @@ function initGrid(){
     }
     grid.push(row);
   }
+  // The top-left square can be black; start on the first white one instead, so
+  // the cursor highlight never paints a black square as if it were playable.
+  const first = grid.flat().findIndex(cell=>!cell.black);
+  cur.r = Math.floor(first/SIZE); cur.c = first%SIZE;
 }
 
 function computeNumbers(){
