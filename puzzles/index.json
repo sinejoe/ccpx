@@ -1,5 +1,11 @@
 [
   {
+    "id": "20270101",
+    "date": "2027-01-01",
+    "title": "“The Best of 2026”",
+    "file": "puzzles/2027-01-01.json"
+  },
+  {
     "id": "20261225",
     "date": "2026-12-25",
     "title": "“Two Become One”",

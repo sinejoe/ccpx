@@ -1,0 +1,334 @@
+{
+  "id": "20270101",
+  "date": "2027-01-01",
+  "kickerDate": "Jan 01 2027",
+  "title": "“The Best of 2026”",
+  "subtitle": "Jonesin' by Matt Jones — it’s true... why would I deceive you?",
+  "solutionSalt": "ccpxwd-2027-ref-solve",
+  "solutionHashesFile": "puzzles/2027-01-01.solution-hashes.txt",
+  "pattern": [
+    "##.....#...#...",
+    "#......#.......",
+    ".......#.......",
+    "...##.......###",
+    ".........#.....",
+    ".....#.....#...",
+    "###...#...#....",
+    "...............",
+    "....#...#...###",
+    "...#.....#.....",
+    ".....#.........",
+    "###.......##...",
+    ".......#.......",
+    ".......#......#",
+    "...#...#.....##"
+  ],
+  "across": [
+    [
+      1,
+      "Sewing machine innovator Howe"
+    ],
+    [
+      6,
+      "“___-Man Fever” (1980s hit)"
+    ],
+    [
+      9,
+      "Luau staple"
+    ],
+    [
+      12,
+      "“The Tenant of Wildfell Hall” novelist Anne"
+    ],
+    [
+      13,
+      "Protective charms"
+    ],
+    [
+      15,
+      "Her “Popstar” was #2 on Rolling Stone’s “100 Best Albums of 2026”"
+    ],
+    [
+      16,
+      "2026 Kennerspiel des Jahres winner, a land-building board game set in a postapocalyptic U.K."
+    ],
+    [
+      17,
+      "Estadio Azteca cheer"
+    ],
+    [
+      18,
+      "Kitchener’s province"
+    ],
+    [
+      20,
+      "Sleeper hit ranked #1 on Variety’s “Best Horror Movies of 2026”"
+    ],
+    [
+      23,
+      "Cranky conditions"
+    ],
+    [
+      27,
+      "Words before both “circus” and “monkeys” in a phrase"
+    ],
+    [
+      28,
+      "Bad time for a car alarm to go off near your window"
+    ],
+    [
+      30,
+      "“Just as I thought!”"
+    ],
+    [
+      31,
+      "“... riding ___ pony”"
+    ],
+    [
+      33,
+      "Zero, at Eurovision"
+    ],
+    [
+      34,
+      "___ mess (British meringue and fruit dessert)"
+    ],
+    [
+      35,
+      "Ryan Gosling movie awarded 2026’s Best Film by the National Board of Review"
+    ],
+    [
+      40,
+      "“50%” prefix"
+    ],
+    [
+      41,
+      "Time period"
+    ],
+    [
+      42,
+      "1.5-volt battery size"
+    ],
+    [
+      43,
+      "“CSI” forensic evidence"
+    ],
+    [
+      44,
+      "Mollusk with a pointed spiral shell"
+    ],
+    [
+      46,
+      "They’re cut when action heroes need to defuse a bomb"
+    ],
+    [
+      50,
+      "Current “SNL” cast member Sherman"
+    ],
+    [
+      52,
+      "Author of “Theo of Golden,” which spent every week of 2026 on the New York Times Best Sellers list"
+    ],
+    [
+      54,
+      "Polite Ren Faire address, maybe"
+    ],
+    [
+      56,
+      "Aviation, e.g."
+    ],
+    [
+      57,
+      "Emmy Rossum drama that’s #3 on rogerebert.com’s “25 Best TV Shows of 2026”"
+    ],
+    [
+      60,
+      "Indie video game where you wander around the Australian bushland, #8 on Collider’s “10 Best Games of 2026”"
+    ],
+    [
+      63,
+      "Lose amateur status"
+    ],
+    [
+      64,
+      "Makes use (of)"
+    ],
+    [
+      65,
+      "Training that may use Resusci Anne"
+    ],
+    [
+      66,
+      "“Grand Theft Auto: ___ Andreas”"
+    ],
+    [
+      67,
+      "“I kid you not!”"
+    ]
+  ],
+  "down": [
+    [
+      1,
+      "“___ Saves Christmas” (1988 film)"
+    ],
+    [
+      2,
+      "Mauna ___ macadamias"
+    ],
+    [
+      3,
+      "Connections in the biz"
+    ],
+    [
+      4,
+      "“The Three Musketeers” character"
+    ],
+    [
+      5,
+      "“I watched that already”"
+    ],
+    [
+      6,
+      "Delusional feeling in Harvey Danger’s “Flagpole Sitta”"
+    ],
+    [
+      7,
+      "Part of ACLU, for short"
+    ],
+    [
+      8,
+      "Picasso’s art movement"
+    ],
+    [
+      9,
+      "MPG part"
+    ],
+    [
+      10,
+      "Giants Hall of Fame slugger Mel"
+    ],
+    [
+      11,
+      "Sorta"
+    ],
+    [
+      12,
+      "Adventuring hobbit"
+    ],
+    [
+      14,
+      "Animal crackers animal"
+    ],
+    [
+      15,
+      "“Who Framed Roger Rabbit?” character"
+    ],
+    [
+      19,
+      "Public assembly meeting sites"
+    ],
+    [
+      21,
+      "Pic on your phone?"
+    ],
+    [
+      22,
+      "1/1 title ender"
+    ],
+    [
+      24,
+      "Letter after theta"
+    ],
+    [
+      25,
+      "Wielder of the hammer called Mjolnir"
+    ],
+    [
+      26,
+      "“Wheel of Fortune” studio"
+    ],
+    [
+      29,
+      "“Search Party” actress Shawkat"
+    ],
+    [
+      32,
+      "Banda ___, Indonesian city devastated by the 2004 Indian Ocean tsunami"
+    ],
+    [
+      34,
+      "“This could have been an ___”"
+    ],
+    [
+      35,
+      "Advanced degrees"
+    ],
+    [
+      36,
+      "Daytime TV actress Sofer"
+    ],
+    [
+      37,
+      "Khayyam the poet"
+    ],
+    [
+      38,
+      "Walks all over"
+    ],
+    [
+      39,
+      "Place for some sprinklers"
+    ],
+    [
+      44,
+      "“I goofed”"
+    ],
+    [
+      45,
+      "Cat caricaturist B. ___"
+    ],
+    [
+      47,
+      "Entertain abundantly"
+    ],
+    [
+      48,
+      "Bad deeds"
+    ],
+    [
+      49,
+      "Basin"
+    ],
+    [
+      51,
+      "Opposed to, hillbilly-style"
+    ],
+    [
+      53,
+      "Cynthia of “Wicked”"
+    ],
+    [
+      55,
+      "Finnish electronics company with a line of smart rings"
+    ],
+    [
+      57,
+      "Agcy. watching for price-fixing"
+    ],
+    [
+      58,
+      "Three-letter late-night booty text"
+    ],
+    [
+      59,
+      "2022 Telugu-language epic"
+    ],
+    [
+      61,
+      "“Wonder Woman” actress Gadot"
+    ],
+    [
+      62,
+      "“Just Dance” game console"
+    ]
+  ]
+}
